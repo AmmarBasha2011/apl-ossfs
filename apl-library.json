@@ -1,0 +1,20 @@
+{
+  "name": "ossfs",
+  "package": "ossfs",
+  "version": "1.0.0",
+  "title": "مكتبة ossfs للغة APL",
+  "description": "مكتبة ossfs للغة APL. كلمات عربية للغة APL تلف حزمة ossfs.",
+  "entry": "ossfs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ossfs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ossfs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ossfs"
+}
